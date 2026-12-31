@@ -6,6 +6,12 @@
 
 ## 安装
 
+**方式一：仓库地址安装（推荐）**
+
+在 Gopeed 扩展页点「从 URL 安装」，填入：`https://github.com/dccmmtop/GoSpeedQurakDownload`
+
+**方式二：本地安装**
+
 1. 打开 Gopeed →「扩展」页面；
 2. 连续点击「安装」按钮 5 次开启开发者模式；
 3. 点「安装本地扩展」，选择本目录（含 `manifest.json` 的那一层）。

@@ -5,6 +5,9 @@
   "description": "从夸克分享链接直接提取文件直链并交给 Gopeed 下载，不转存到个人网盘。需在扩展设置中填写夸克 Cookie。",
   "icon": "icon.png",
   "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/dccmmtop/GoSpeedQurakDownload"
+  },
   "scripts": [
     {
       "event": "onResolve",
