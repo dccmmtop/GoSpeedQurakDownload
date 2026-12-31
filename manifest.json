@@ -1,0 +1,38 @@
+{
+  "name": "quark-direct",
+  "author": "quark-link",
+  "title": "夸克网盘直链提取（免转存）",
+  "description": "从夸克分享链接直接提取文件直链并交给 Gopeed 下载，不转存到个人网盘。需在扩展设置中填写夸克 Cookie。",
+  "icon": "icon.png",
+  "version": "1.0.0",
+  "scripts": [
+    {
+      "event": "onResolve",
+      "match": {
+        "urls": [
+          "*://pan.quark.cn/s/*",
+          "*://drive.quark.cn/s/*"
+        ]
+      },
+      "entry": "dist/index.js"
+    },
+    {
+      "event": "onStart",
+      "match": {
+        "labels": [
+          "quark-link@quark-direct"
+        ]
+      },
+      "entry": "dist/index.js"
+    }
+  ],
+  "settings": [
+    {
+      "name": "cookie",
+      "title": "夸克 Cookie",
+      "description": "浏览器无痕模式登录 pan.quark.cn 后，F12 -> Network -> 找 list 请求，复制 Request Headers 中的 Cookie 值填入。扩展会自动合并响应中的 __puus/__pus；Cookie 失效时重新复制即可。",
+      "type": "string",
+      "value": ""
+    }
+  ]
+}
